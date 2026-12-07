@@ -1,0 +1,147 @@
+[
+    {
+        "name": "hotel",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "lead_time",
+        "type": "number",
+        "default": 69.0
+    },
+    {
+        "name": "arrival_date_year",
+        "type": "number",
+        "default": 2016.0
+    },
+    {
+        "name": "arrival_date_month",
+        "type": "number",
+        "default": 6.0
+    },
+    {
+        "name": "arrival_date_week_number",
+        "type": "number",
+        "default": 27.0
+    },
+    {
+        "name": "arrival_date_day_of_month",
+        "type": "number",
+        "default": 16.0
+    },
+    {
+        "name": "stays_in_weekend_nights",
+        "type": "number",
+        "default": 1.0
+    },
+    {
+        "name": "stays_in_week_nights",
+        "type": "number",
+        "default": 2.0
+    },
+    {
+        "name": "adults",
+        "type": "number",
+        "default": 2.0
+    },
+    {
+        "name": "children",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "babies",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "meal",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "country",
+        "type": "number",
+        "default": 85.0
+    },
+    {
+        "name": "market_segment",
+        "type": "number",
+        "default": 5.0
+    },
+    {
+        "name": "distribution_channel",
+        "type": "number",
+        "default": 3.0
+    },
+    {
+        "name": "is_repeated_guest",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "previous_cancellations",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "previous_bookings_not_canceled",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "reserved_room_type",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "assigned_room_type",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "booking_changes",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "deposit_type",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "agent",
+        "type": "number",
+        "default": 14.0
+    },
+    {
+        "name": "company",
+        "type": "number",
+        "default": 179.0
+    },
+    {
+        "name": "days_in_waiting_list",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "customer_type",
+        "type": "number",
+        "default": 2.0
+    },
+    {
+        "name": "adr",
+        "type": "number",
+        "default": 94.5
+    },
+    {
+        "name": "required_car_parking_spaces",
+        "type": "number",
+        "default": 0.0
+    },
+    {
+        "name": "total_of_special_requests",
+        "type": "number",
+        "default": 0.0
+    }
+]
